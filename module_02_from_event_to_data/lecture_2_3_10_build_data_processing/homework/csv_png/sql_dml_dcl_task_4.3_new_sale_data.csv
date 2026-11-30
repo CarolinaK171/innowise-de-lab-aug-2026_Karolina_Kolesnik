@@ -1,0 +1,2 @@
+"sales_id","employee_id","customer_id","product_id","quantity","discount","total_price","sales_timestamp","transaction_number"
+2000002,327,99000,302,5,0.12,36.52,"2023-10-05 3:09:00",T0002000002
