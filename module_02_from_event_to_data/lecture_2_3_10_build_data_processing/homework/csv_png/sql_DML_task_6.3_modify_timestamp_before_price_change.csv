@@ -1,0 +1,48 @@
+"product_id","product_name","price","category_id","class","modify_timestamp","resistant","is_allergic","vitality_days"
+1,Raspberries Family Pack,46.57,1,A,"2026-11-29 21:52:47",No,Yes,124
+506,Grapefruit Morocco,43.56,1,A,"2026-11-29 21:52:47",Yes,Yes,85
+2,Pears Classic,49.27,1,A,"2026-11-29 21:52:47",No,No,81
+3,Blueberries Family Pack,61.73,1,A,"2026-11-29 21:52:47",Yes,Yes,107
+4,Bananas Premium,54.83,1,A,"2026-11-29 21:52:47",No,Yes,127
+5,Raspberries Classic,62.72,1,A,"2026-11-29 21:52:47",Yes,No,170
+6,White Grapes,13.69,1,A,"2026-11-29 21:52:47",Yes,Yes,84
+8,White Grapes Family Pack,24.86,1,A,"2026-11-29 21:52:47",No,Yes,165
+9,Blueberries,47.41,1,A,"2026-11-29 21:52:47",No,No,79
+10,Raspberries Family Pack #10,44.62,1,A,"2026-11-29 21:52:47",Yes,Yes,90
+11,Plums Premium,5.76,1,A,"2026-11-29 21:52:47",No,Yes,177
+12,Kiwi Small Pack,57.18,1,A,"2026-11-29 21:52:47",No,Yes,77
+13,Blueberries Family Pack #13,48.38,1,A,"2026-11-29 21:52:47",No,No,159
+14,Plums Premium #14,15.39,1,A,"2026-11-29 21:52:47",No,Yes,22
+15,Bananas Family Pack #15,41.02,1,A,"2026-11-29 21:52:47",No,Yes,108
+16,Plums,64.16,1,A,"2026-11-29 21:52:47",No,Yes,39
+17,Raspberries Premium,49.9,1,A,"2026-11-29 21:52:47",Yes,No,121
+18,Blueberries Small Pack,1.81,1,A,"2026-11-29 21:52:47",No,Yes,139
+19,Bananas Premium #19,54.47,1,A,"2026-11-29 21:52:47",Yes,Yes,105
+20,Blueberries #20,61.5,1,A,"2026-11-29 21:52:47",Yes,No,135
+21,Red Apples Classic,59.95,1,A,"2026-11-29 21:52:47",Yes,Yes,71
+22,Bananas Classic,47.56,1,A,"2026-11-29 21:52:47",Yes,Yes,178
+23,Kiwi,11.98,1,A,"2026-11-29 21:52:47",No,Yes,148
+24,Mandarins Premium,26.66,1,A,"2026-11-29 21:52:47",No,No,142
+25,Kiwi Classic,17.18,1,A,"2026-11-29 21:52:47",No,Yes,160
+26,Raspberries Family Pack #26,38.59,1,A,"2026-11-29 21:52:47",Yes,Yes,68
+7,Bananas Family Pack,56.03,1,A,"2026-11-29 21:52:47",No,Yes,172
+507,Grapefruit Morocco,36.0,1,C,"2026-11-29 21:52:47",Yes,Yes,85
+27,Bananas Classic #27,55.62,1,A,"2026-11-29 21:52:47",Yes,No,134
+28,Mandarins,9.93,1,A,"2026-11-29 21:52:47",No,Yes,131
+29,Plums Family Pack,7.55,1,A,"2026-11-29 21:52:47",No,No,118
+30,Plums Small Pack,55.88,1,A,"2026-11-29 21:52:47",Yes,Yes,113
+31,White Grapes Classic,17.23,1,A,"2026-11-29 21:52:47",No,Yes,118
+32,Blueberries Premium,30.65,1,A,"2026-11-29 21:52:47",No,Yes,22
+33,Raspberries Classic #33,62.47,1,A,"2026-11-29 21:52:47",Yes,No,134
+34,Kiwi Family Pack,55.91,1,A,"2026-11-29 21:52:47",Yes,No,10
+35,Plums Premium #35,59.78,1,A,"2026-11-29 21:52:47",No,No,152
+36,Kiwi Family Pack #36,13.55,1,A,"2026-11-29 21:52:47",Yes,Yes,90
+37,Red Apples Classic #37,38.31,1,A,"2026-11-29 21:52:47",Yes,Yes,140
+38,Bananas Family Pack #38,5.91,1,A,"2026-11-29 21:52:47",Yes,No,40
+39,Mandarins #39,38.96,1,A,"2026-11-29 21:52:47",Yes,No,178
+40,Raspberries Premium #40,60.31,1,A,"2026-11-29 21:52:47",No,Yes,77
+41,Plums Family Pack #41,43.8,1,A,"2026-11-29 21:52:47",No,No,28
+42,Red Apples Small Pack,40.63,1,A,"2026-11-29 21:52:47",Yes,Yes,147
+43,Mandarins #43,18.26,1,A,"2026-11-29 21:52:47",Yes,Yes,104
+44,Pears Family Pack,29.14,1,A,"2026-11-29 21:52:47",No,Yes,180
+45,Raspberries Premium #45,60.14,1,A,"2026-11-29 21:52:47",Yes,No,39
