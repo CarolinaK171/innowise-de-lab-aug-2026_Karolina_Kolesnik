@@ -93,21 +93,23 @@ ORDER BY total_revenue_ranking;
 
 CREATE OR REPLACE VIEW mart.mart_product_seasonality AS
 WITH categories_data AS (
-    SELECT dd.full_date, dd.year_num, dd.month_num, dd.month_name, dl.city_id, dc.category_name, sum(t.total_price) AS monthly_revenue_by_category
+    SELECT dc.category_id, dc.category_name, dd.year_num, dd.month_num, dd.month_name,
+            sum(t.total_price) AS monthly_revenue_by_category, 
+            count (t.transaction_number) AS monthly_purchase_number_by_category,        
+            ds.shop_id, ds.address, dl.city_name, dl.country_name
         FROM gold.fact_sales t
         JOIN gold.dim_date dd ON t.date_key = dd.date_key
         JOIN gold.dim_category dc ON t.category_key = dc.category_key
+        JOIN gold.dim_shop ds ON t.shop_key = ds.shop_key
         JOIN gold.dim_location dl ON t.location_key = dl.location_key
-    GROUP BY dd.full_date, dd.year_num, dd.month_num, dd.month_name, dl.city_id, dc.category_name
+    GROUP BY dc.category_id, dc.category_name, dd.year_num, dd.month_num, dd.month_name, ds.shop_id, ds.address, dl.city_name, dl.country_name 
 )
-SELECT full_date, month_name, year_num, city_id, category_name, monthly_revenue_by_category,
-dense_rank() OVER (PARTITION BY year_num, month_name, city_id ORDER BY monthly_revenue_by_category DESC) AS monthly_revenue_ranking,
-SUM(monthly_revenue_by_category) OVER (PARTITION BY city_id, category_name) AS total_revenue_by_category
+SELECT *,
+    dense_rank() OVER (PARTITION BY year_num, month_num, shop_id ORDER BY monthly_revenue_by_category DESC) AS revenue_ranking_in_shop_sales,
+    ROUND(monthly_revenue_by_category/monthly_purchase_number_by_category, 2) AS monthly_average_cheque_by_category
 FROM categories_data
-ORDER BY year_num, month_num, city_id, monthly_revenue_ranking;
+ORDER BY year_num, month_num, month_name, shop_id, dense_rank() OVER (PARTITION BY year_num, month_num, shop_id ORDER BY monthly_revenue_by_category DESC);
 
-
-ORDER BY year_num, month_num, city_id, monthly_revenue_ranking;
 
 
 
